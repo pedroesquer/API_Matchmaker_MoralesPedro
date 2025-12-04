@@ -1,0 +1,4 @@
+com\itson\apimatchmaker_moralespedro\JakartaRestConfiguration.class
+api\PerfilesResource.class
+com\itson\apimatchmaker_moralespedro\resources\JakartaEE10Resource.class
+dtos\ProfileDTO.class

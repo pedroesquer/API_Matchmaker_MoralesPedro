@@ -1,0 +1,10 @@
+persistencia\IProfileDAO.class
+negocio\ProfileBO.class
+excepciones\PersistenciaException.class
+dominio\Profile_.class
+negocio\ProfileMapper.class
+persistencia\ManejadorConexiones.class
+dominio\Profile.class
+excepciones\NegocioException.class
+dominio\ProfileDTO.class
+persistencia\ProfileDAO.class
